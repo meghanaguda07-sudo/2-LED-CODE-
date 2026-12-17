@@ -1,0 +1,20 @@
+#define LED 6
+#define LED 7
+
+void setup()
+{
+  pinMode(LED 1, OUTPUT);
+  pinMode(LED 2, OUTPUT);
+}
+
+void loop()
+{
+  digitalWrite(LED 1, HIGH);
+  digitalWrite(LED 2, LOW);
+  delay(20000);
+
+  digitalWrite(LED 1, LOW);
+  delay(20000);
+
+  digitalWrite(LED 2, HIGH);
+}
